@@ -1,6 +1,6 @@
 Component,Quantity,Unit Price (USD),Line Total (USD),Product Link,Status,Notes
 ESP32 camera board with PSRAM,1,17,17,https://www.amazon.com/dp/B0GLWRBPJ4,To purchase,Wi-Fi camera for MacBook vision processing
-DFRobot TFS20-L ToF LiDAR,1,44,44,https://www.dfrobot.com/product-2951.html?gad_source=1&gad_campaignid=834127384&gbraid=0AAAAADucPlDg-RR97ghR9NkFXcNYYggDM&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyou16s5YzCbKehLiAU9csyT4YI1vDNXD7nEBlB7rEINxWDgCMFfHIr0aAql9EALw_wcB,To purchase,Range measurements to create 3D scan
+DFRobot TFS20-L ToF LiDAR,1,44,44,https://www.dfrobot.com/product-2951.html?gad_source=1&gad_campaignid=834127384&gbraid=0AAAAADucPlDg-RR97ghR9NkFXcNYYggDM&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyou16s5YzCbKehLiAU9csyT4YI1vDNXD7nEBlB7rEINxWDgCMFfHIr0aAql9EALw_wcB,Paying Myself,Range measurements to create 3D scan
 Micro servos (pan and tilt),2,5,10,https://www.amazon.com/dp/B0CNL755KP,To purchase,"Two units, $10 total"
 BTS7960 drive motor driver,1,2.69,2.69,https://electropeak.com/bts7960-43a-high-power-motor-driver-module,To purchase,Rear brushed motor control
 5 V voltage regulator,1,10,10,https://www.amazon.com/dp/B0CQ1R55BV,To purchase,Regulated electronics/servo power
@@ -14,6 +14,6 @@ MacBook,1,0,0,,Already owned,Vision processing
 3D-printed brackets and mounts,1,0,0,,Free,
 "Wires, connectors, screws",1,0,0,,Already owned,
 PARTS SUBTOTAL,,,$103.63,,,
-Shipping,,,$6.85,,Verify at checkout,
-Tax,,,$11.04,,Verify at checkout,
+Shipping,,,$6.85,,Paying Myself,
+Tax,,,$11.04,,Paying Myself,
 Total,,,$121.52,,,
