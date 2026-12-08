@@ -42,6 +42,11 @@ https://github.com/gcgoodwin/TerrainTrack/blob/main/electronics/TERRAINTRACK_Wir
 <img width="916" height="694" alt="Wiring" src="https://github.com/user-attachments/assets/1f44c556-e17a-4ec4-8172-a39b3e5823f4" />
 
 
+Update Monday, December 7th, 2026: I have printed the CAD for the Camera Gimble and have assembled a prototype without the electronic components. The physical assembly fits the car's dimensions very well from initial observations. However, its true fit with the electronic components must still be tested, specifically the ESP 32 camera and LIDAR sensor. For now, the exact fit of the electronic components remains theoretical.
+
+![alt text](Physical_Assembly_Front.HEIC)
+
+
 
 ## Bill of Materials (BOM)
 
