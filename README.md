@@ -47,7 +47,7 @@ Update Monday, December 7th, 2026: I have printed the CAD for the Camera Gimble 
 
 
 
-Update Monday, December 7th, 2026: I have printed the CAD for the Camera Gimble and have assembled a prototype without the electronic components. The physical assembly fits the car's dimensions very well from initial observations. However, its true fit with the electronic components must still be tested, specifically the ESP 32 camera and LIDAR sensor. For now, the exact fit of the electronic components remains theoretical.
+
 
 ![alt text](Physical_Assembly_Front.HEIC)
 
