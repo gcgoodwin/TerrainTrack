@@ -3,7 +3,7 @@ title: "TerrainTrack"
 github: "https://github.com/gcgoodwin/TerrainTrack"
 description: "TerrainTrack is my project for an autonomous vehicle with obstacle aware tracking capabilities. This vehicle will aim to achieve this by mounting a camera and a LIDAR distance sensor on a modified remote control car that can drive autonomously. In this way, the vehicle will rely on this 3D scan of its surroundings to autonomously traverse through uneven terrain so that it can track and follow targets. I am building this because most simple robots with tracking capabilities can track a person/ moving object, but they don't necessarily understand whether the ground between them and that person is actually traversable. For example, someone walking down a sidewalk and stepping onto the road through a driveway ramp. A basic following robot might simply drive toward them, encounter a curb, and get stuck and get damaged. TerrainTrack aims to solve this problem by creating a #D scan of its surroundings so that it can plot courses that are terrain aware."
 created_at: "2026-11-26"
-total_time: "14h"
+total_time: "15h"
 ---
 
 # November 25, 2026: Initial RC Car Inspection and Steering Problem
@@ -72,3 +72,17 @@ As for designing the screw, I had the overall length including the head to 10.98
 
 **Total time spent: 1h 30m**
 
+# December 8, 2026: Prototype 1
+<!-- fabricate:entry 5470 -->
+
+Today the prints came out for the camera mount. I assembled the parts without the electronics and I found that most of the parts fit quite well. Specifically, The deck mount along with the legs fit almost perfectly into their respective slots. One minor issue is that since the leg heights were rough estimates. the deck height was a bit uneven, one side being about 0.1-2 mm higher then the other side, which is think shouldn't be too much of a problem. The screws and nuts, meant to make the deck removable came out less satisfying, however: Since the screws were so small, they barely fit in with each other and, as a result, one of the screw heads came off when assembling making it so that one of the legs were permanently stuck to the deck. After this assembling process, I found that I have to reprint one leg that supports the deck and a couple more screws/nuts.
+
+![](https://fabricate.hackclub-assets.com/b8f4ff38c0fb80c1ca02fb1fab57e74dd54a77735afba5c82310a9103c72441b/image-png/tempImagenBiGvd.png)
+
+
+
+
+
+![](https://fabricate.hackclub-assets.com/af8c3c40ca1df0f4c37be8378317238fcc314d6b4cb77748fcf8c3cab6ead65c/image-jpeg/tempImagelioy2j.jpg)
+
+**Total time spent: 1h**
